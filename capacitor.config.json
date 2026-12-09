@@ -1,0 +1,9 @@
+{
+  "appId": "com.dineflow.rms",
+  "appName": "DineFlow RMS",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
